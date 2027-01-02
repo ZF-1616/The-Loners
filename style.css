@@ -85,6 +85,18 @@ button {
     transition: 0.2s ease;
 }
 
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 999px;
+    color: #353b46;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.theme-toggle:hover,
 .nav-links a:hover,
 .nav-links a.active {
     background: #e7f3ff;
